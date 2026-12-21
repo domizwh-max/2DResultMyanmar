@@ -1,4 +1,4 @@
-// Market history data updated at 2026-12-20T17:51:52.316Z
+// Market history data updated at 2026-12-21T21:45:35.397Z
 const marketHistoryData = {
   "27/11/2025": {
     "date": "27/11/2025",
@@ -5820,6 +5820,21 @@ const marketHistoryData = {
   "20/12/2026": {
     "date": "20/12/2026",
     "dayName": "Sunday",
+    "entries": [
+      {
+        "time": "20:00:00",
+        "set1201": "1,261.23",
+        "value1201": "13,522.14",
+        "lucky1201": "32",
+        "set1630": "1,252.71",
+        "value1630": "23,180.98",
+        "lucky1630": "10"
+      }
+    ]
+  },
+  "21/12/2026": {
+    "date": "21/12/2026",
+    "dayName": "Monday",
     "entries": [
       {
         "time": "20:00:00",
